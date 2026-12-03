@@ -1,0 +1,52 @@
+# Eclipse 工作空间配置
+.metadata/
+.recommenders/
+
+# Eclipse 本地配置
+.settings/
+*.launch
+
+# 编译输出目录
+Debug/
+Release/
+build/
+bin/
+out/
+
+# CMake 生成文件
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# 编译中间文件
+*.o
+*.obj
+*.d
+*.a
+*.lib
+
+# 可执行文件
+*.exe
+*.out
+*.elf
+
+# 动态链接库
+*.dll
+*.so
+*.dylib
+
+# 调试文件
+*.pdb
+*.dSYM/
+
+# 日志及临时文件
+*.log
+*.tmp
+*.bak
+*.swp
+
+# 操作系统生成文件
+.DS_Store
+Thumbs.db
